@@ -4,16 +4,6 @@
 
 iCAD MQTT Consumer listens to a MQTT broker for transmissions from [Trunk Recorder](https://github.com/robotastic/trunk-recorder) utilizing the [MQTT Status Plugin](https://github.com/taclane/trunk-recorder-mqtt-status)
 
-### Basic Process
-
-This consumer will then process the **WAV** audio file. 
-* Sending **M4A** to OpenMHZ.
-* Sending **M4A** to Broadcastify Calls
-* Sending **WAV** to one or more RDIO instances
-* Sending **JSON** to [iCAD Player](https://github.com/TheGreatCodeholio/icad_player) (WIP)
-* Sending **JSON** to [iCAD Alerting](https://github.com/TheGreatCodeholio/icad_alert_api)
-* Sending data from the **JSON** to one or more webhooks.
-
 ## Features
 
 ***
