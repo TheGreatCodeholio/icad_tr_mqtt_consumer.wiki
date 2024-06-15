@@ -1,8 +1,5 @@
-# Overview
-
-***
-
 iCAD MQTT Consumer listens to a MQTT broker for transmissions from [Trunk Recorder](https://github.com/robotastic/trunk-recorder) utilizing the [MQTT Status Plugin](https://github.com/taclane/trunk-recorder-mqtt-status)
+
 
 ## Features
 
