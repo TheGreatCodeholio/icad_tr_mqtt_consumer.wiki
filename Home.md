@@ -8,7 +8,7 @@ iCAD MQTT Consumer listens to a MQTT broker for transmissions from [Trunk Record
 
 ***
 
-* Python 3.10 or higher
+* Python 3.10+
   * [icad-tone-detection](https://pypi.org/project/icad-tone-detection/) - 1.4+
   * [paho-mqtt](https://pypi.org/project/paho-mqtt/)
   * [colorama](https://pypi.org/project/colorama/)
