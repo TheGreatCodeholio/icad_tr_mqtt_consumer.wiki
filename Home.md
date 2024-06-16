@@ -4,6 +4,27 @@
 
 iCAD MQTT Consumer listens to a MQTT broker for transmissions from [Trunk Recorder](https://github.com/robotastic/trunk-recorder) utilizing the [MQTT Status Plugin](https://github.com/taclane/trunk-recorder-mqtt-status)
 
+## Requirements
+
+***
+
+* Python 3.10 or higher
+* * [icad-tone-detection](https://pypi.org/project/icad-tone-detection/) - 1.4+
+* * [paho-mqtt](https://pypi.org/project/paho-mqtt/)
+* * [colorama](https://pypi.org/project/colorama/)
+* * [google-cloud-storage](https://pypi.org/project/google-cloud-storage/)
+* * [boto3](https://pypi.org/project/boto3/)
+* * [botocore](https://pypi.org/project/botocore/)
+* * [paramiko](https://pypi.org/project/paramiko/)
+* * [requests](https://pypi.org/project/requests/)
+* * [requests-toolbelt](https://pypi.org/project/requests-toolbelt/)
+
+* Trunk Recorder with MQTT Plugin v5.0+
+* * [Trunk Recorder](https://github.com/robotastic/trunk-recorder) rc/v5.0 branch
+* * [MQTT Status Plugin](https://github.com/taclane/trunk-recorder-mqtt-status) test/autobuild branch
+
+* MQTT Broker
+* * Any MQTT Broker will work, but tweaks may need to be needed to increase message sizes. 
 
 ## Features
 
