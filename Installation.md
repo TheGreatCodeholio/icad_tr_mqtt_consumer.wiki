@@ -12,7 +12,7 @@ cd /home/user
 2. Clone the repository:
 
 ```
-git clone https://github.com/your-repo/icad_tr_mqtt_consumer.git
+git clone https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer.git
 ```
 
 3. Navigate to the project directory:
