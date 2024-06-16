@@ -9,13 +9,13 @@ Navigate to the directory where you want to clone the project:
 cd /home/user
 ```
 
-2. Clone the repository:
+Clone the repository:
 
 ```
 git clone https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer.git
 ```
 
-3. Navigate to the project directory:
+Navigate to the project directory:
 
 ```
 cd icad_tr_mqtt_consumer
