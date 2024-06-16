@@ -87,3 +87,4 @@ Check the status of the service to ensure it is running correctly:
     ```bash
     sudo systemctl status icad_tr_mqtt_consumer.service
     ```
+That's it! Your `iCAD Trunk Recorder MQTT Consumer` service is now set up to use a Python virtual environment and is installed as a systemd service. It will try to run, but it will fail until you configure it properly. 
