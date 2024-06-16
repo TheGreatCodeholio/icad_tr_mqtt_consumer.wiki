@@ -12,25 +12,25 @@ cd /home/user/icad_tr_mqtt_consumer
 
 Create a virtual environment named `venv`:
 
-    ```
-    python3 -m venv venv
-    ```
+```
+python3 -m venv venv
+```
 
 ## Step 2: Activate the Virtual Environment
 
 Activate the virtual environment:
 
-    ```bash
-    source venv/bin/activate
-    ```
+```
+source venv/bin/activate
+```
 
 ## Step 3: Install Required Packages
 
 Install the required packages inside the virtual environment:
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+```bash
+pip install -r requirements.txt
+```
 
 ## Step 4: Update and Install the Systemd Service File
 
