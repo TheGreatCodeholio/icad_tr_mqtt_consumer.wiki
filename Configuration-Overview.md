@@ -1,0 +1,1 @@
+iCAD TR MQTT Consumer requires a configuration file to run. It is located in `etc/config.json` fromt he root of where you cloned the repo.
