@@ -18,10 +18,13 @@ This is the first level of keys in the JSON configuration file. These key hold t
     "mqtt": { ...
 
 }
+```
 
 ## System Level
+
 The system level is a system object under the Global `systems` key. The object has a key that is the systems `short_name` from Trunk Recorder. This is where all of the settings for a system are located. 
 
+```
 {
     "systems": [
         "example-system": {
@@ -29,3 +32,4 @@ The system level is a system object under the Global `systems` key. The object h
         }
     ]
 }
+```
