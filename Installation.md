@@ -5,9 +5,8 @@ This guide assumes you have Trunk Recorder with MQTT Status Plugin installed and
 
 Navigate to the project directory:
 
-    ```bash
-    cd /home/user/icad_tr_mqtt_consumer
-    ```
+`cd /home/user/icad_tr_mqtt_consumer`
+
 
 Create a virtual environment named `venv`:
 
