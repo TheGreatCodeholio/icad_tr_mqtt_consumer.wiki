@@ -1,2 +1,2 @@
 * [Overview](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki)
-* [Installation]()
+* [Installation](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Installation)
