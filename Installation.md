@@ -1,6 +1,3 @@
-# Installation
-
-***
 
 This guide assumes you have Trunk Recorder with MQTT Status Plugin installed and sending messages to MQTT. For information on how to do that check the Trunk Recorder Github and MQTT Status Plugin Github.
 
