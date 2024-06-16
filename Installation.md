@@ -1,7 +1,28 @@
 
 This guide assumes you have Trunk Recorder with MQTT Status Plugin installed and sending messages to MQTT. For information on how to do that check the Trunk Recorder Github and MQTT Status Plugin Github.
 
-## Step 1: Create a Virtual Environment
+## Step 1: Clone the Repository
+
+Navigate to the directory where you want to clone the project:
+
+```
+cd /home/user
+```
+
+2. Clone the repository:
+
+```
+git clone https://github.com/your-repo/icad_tr_mqtt_consumer.git
+```
+
+3. Navigate to the project directory:
+
+```
+cd icad_tr_mqtt_consumer
+```
+
+
+## Step 2: Create a Virtual Environment
 
 Navigate to the project directory:
 
@@ -16,7 +37,7 @@ Create a virtual environment named `venv`:
 python3 -m venv venv
 ```
 
-## Step 2: Activate the Virtual Environment
+## Step 3: Activate the Virtual Environment
 
 Activate the virtual environment:
 
@@ -24,7 +45,7 @@ Activate the virtual environment:
 source venv/bin/activate
 ```
 
-## Step 3: Install Required Packages
+## Step 4: Install Required Packages
 
 Install the required packages inside the virtual environment:
 
@@ -32,7 +53,7 @@ Install the required packages inside the virtual environment:
 pip install -r requirements.txt
 ```
 
-## Step 4: Update and Install the Systemd Service File
+## Step 5: Update and Install the Systemd Service File
 
 Open the example service file located at `/home/user/icad_tr_mqtt_consumer/bin/icad_tr_mqtt_consumer.service` in a text editor:
 
@@ -73,7 +94,7 @@ Ensure the service file has the correct permissions:
 sudo chmod 644 /etc/systemd/system/icad_tr_mqtt_consumer.service
 ```
 
-## Step 5: Reload and Enable the Systemd Service
+## Step 6: Reload and Enable the Systemd Service
 
 
 Reload the systemd daemon to apply the changes:
@@ -94,7 +115,7 @@ Enable the service to start on boot:
 sudo systemctl enable icad_tr_mqtt_consumer.service
 ```
 
-## Step 6: Verify the Service
+## Step 7: Verify the Service
 
 Check the status of the service to ensure it is running correctly:
 
