@@ -6,9 +6,7 @@ This guide assumes you have Trunk Recorder with MQTT Status Plugin installed and
 Navigate to the project directory:
 
 ```
-
 cd /home/user/icad_tr_mqtt_consumer
-
 ```
 
 
