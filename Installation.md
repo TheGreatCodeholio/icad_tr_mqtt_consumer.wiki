@@ -12,7 +12,7 @@ cd /home/user/icad_tr_mqtt_consumer
 
 Create a virtual environment named `venv`:
 
-    ```bash
+    ```
     python3 -m venv venv
     ```
 
