@@ -15,7 +15,8 @@ This is the first level of keys in the JSON configuration file. These key hold t
     #Global Level
     "log_level": 1,
     "temp_file_path": "/dev/shm",
-    "mqtt": { ...
+    "mqtt": { ... },
+    "systems": { ... }
 
 }
 ```
@@ -26,10 +27,23 @@ The system level is a system object under the Global `systems` key. The object h
 
 ```
 {
-    "systems": [
+    "systems": {
         "example-system": {
         #System Level
+        ""
+        "archive": { ... },
+        "audio_compression": { ... },
+        "icad_tone_detect_legacy": { ... },
+        "tone_detection": { ... },
+        "transcribe": { ... },
+        "openmhz": { ... },
+        "broadcastify_calls": { ... },
+        "icad_player": { ... },
+        "rdio_systems": { ... },
+        "icad_alerting": { ... },
+        "webhooks": { ... },
+        "talkgroup_config": { ... }
         }
-    ]
+    }
 }
 ```
