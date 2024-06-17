@@ -1,6 +1,6 @@
 * [Overview](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki)
 * [Installation](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Installation)
-* [Configuration Basic](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Configuration-Basics)
+* [Configuration Basics](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Configuration-Basics)
 * Global Configuration
   * [Log Level](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Log-Level)
   * [Temporary File Path](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Temporary-File-Settings)
