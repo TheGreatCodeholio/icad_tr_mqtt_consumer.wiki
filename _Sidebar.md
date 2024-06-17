@@ -3,6 +3,6 @@
 * [Configuration Basic](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Configuration-Basics)
 * Global Configuration
   * [Log Level]()
-  * [Temporary File Path]()
+  * [Temporary File Path](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Temporary-File-Settings)
   * [MQTT Configuration](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/MQTT-Configuration)
   
