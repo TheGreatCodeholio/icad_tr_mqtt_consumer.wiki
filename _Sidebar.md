@@ -9,4 +9,4 @@
   * [System Configuration Overview](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/System-Configuration-Overview)
   * [Archive](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Archive)
   * [Audio Compression](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Audio-Compression)
-  * []()
+  * [Tone Detection](https://github.com/TheGreatCodeholio/icad_tr_mqtt_consumer/wiki/Tone-Detection)
