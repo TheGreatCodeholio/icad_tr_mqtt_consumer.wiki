@@ -47,57 +47,99 @@ This block would be located inside a system block for a specific system.
 ```
 
 ### General Settings
-* `"enabled"`
-  * `0` to disabled archiving
-  * `1` to enable archiving
-* `"archive_type"`
-  * Specifies storage to use for archiving.
-  * Possible values: `"google_cloud"`, `"aws_s3"`, `"scp"`, `"local"`.
-* `"archive_path"`:
-  * The base path where the archived files will be stored.
-  * For `"google_cloud"` and `"aws_s3"` this is the path created in the bucket.
-  * For the `"scp"`, `"local"` this is the full path to where the files should be copied.
 
-* `"archive_days"`:
-    * The number of days after which archived files should be deleted.
-    * `0` means no files will be deleted based on age.
+- **enabled**: 
+  - *Type*: `int`
+  - *Description*: Indicates whether archiving is enabled.
+    - `0`: Disable archiving.
+    - `1`: Enable archiving.
 
-* `"archive_extensions"`:
-   * A list of file extensions to be archived.
-   * Example: [".wav", ".m4a", ".json"].
+- **archive_type**: 
+  - *Type*: `str`
+  - *Description*: Specifies the storage backend to use for archiving.
+    - Possible values: `"google_cloud"`, `"aws_s3"`, `"scp"`, `"local"`.
+
+- **archive_path**: 
+  - *Type*: `str`
+  - *Description*: The base path where the archived files will be stored.
+    - For `"google_cloud"` and `"aws_s3"`, this is the path created in the bucket.
+    - For `"scp"` and `"local"`, this is the full path to where the files should be copied.
+
+- **archive_days**: 
+  - *Type*: `int`
+  - *Description*: The number of days after which archived files should be deleted.
+    - `0`: No files will be deleted based on age.
+
+- **archive_extensions**: 
+  - *Type*: `list`
+  - *Description*: A list of file extensions to be archived.
+    - Example: `[".wav", ".m4a", ".json"]`.
 
 ### Google Cloud Storage Configuration
+
 Use this to archive to a Google Cloud Storage Bucket.
 
-* `"google_cloud"`:
-   * `"project_id"`: The Google Cloud project ID.
-   * `"bucket_name"`: The name of the Google Cloud Storage bucket.
-   * `"credentials_file"`: Path to the JSON file containing Google Cloud service account credentials.
+- **google_cloud**: 
+  - **project_id**: 
+    - *Type*: `str`
+    - *Description*: The Google Cloud project ID.
+  - **bucket_name**: 
+    - *Type*: `str`
+    - *Description*: The name of the Google Cloud Storage bucket.
+  - **credentials_file**: 
+    - *Type*: `str`
+    - *Description*: Path to the JSON file containing Google Cloud service account credentials.
 
 ### AWS S3 Configuration
-Use this to archive to AWS S3 Bucket.
 
-* `"aws_s3"`
-  * `"access_key_id"`: AWS access key ID.
-  * `"secret_access_key"`: AWS secret access key.
-  * `"bucket_name"`: The name of the AWS S3 bucket.
-  * `"region"`: The AWS region where the S3 bucket is located.
+Use this to archive to an AWS S3 Bucket.
+
+- **aws_s3**: 
+  - **access_key_id**: 
+    - *Type*: `str`
+    - *Description*: AWS access key ID.
+  - **secret_access_key**: 
+    - *Type*: `str`
+    - *Description*: AWS secret access key.
+  - **bucket_name**: 
+    - *Type*: `str`
+    - *Description*: The name of the AWS S3 bucket.
+  - **region**: 
+    - *Type*: `str`
+    - *Description*: The AWS region where the S3 bucket is located.
 
 ### SCP (Secure Copy Protocol) Configuration
-Use this to upload to a remote webserver.
 
-* `"scp"`:
-  * `"host"`: The hostname or IP address of the SCP server.
-  * `"port"`: The port number for SCP connection (default is 22).
-  * `"user"`: The username for SCP login.
-  * `"password"`: The password for SCP login.
-  * `"private_key_path"`: Path to the private key file for SCP authentication.
-  * `"base_url"`: The base URL for accessing archived files. 
-    * If archiving to a folder named `audio` on a webserver who's root folder is `/var/www/public_html` this would be `https://example.com/audio/` 
+Use this to upload to a remote web server.
+
+- **scp**: 
+  - **host**: 
+    - *Type*: `str`
+    - *Description*: The hostname or IP address of the SCP server.
+  - **port**: 
+    - *Type*: `int`
+    - *Default*: `22`
+    - *Description*: The port number for SCP connection.
+  - **user**: 
+    - *Type*: `str`
+    - *Description*: The username for SCP login.
+  - **password**: 
+    - *Type*: `str`
+    - *Description*: The password for SCP login.
+  - **private_key_path**: 
+    - *Type*: `str`
+    - *Description*: Path to the private key file for SCP authentication.
+  - **base_url**: 
+    - *Type*: `str`
+    - *Description*: The base URL for accessing archived files.
+    - Example: If archiving to a folder named `audio` on a web server whose root folder is `/var/www/public_html`, this would be `https://example.com/audio/`.
 
 ### Local Storage Configuration
-Use this if there is a local webserver on the machine.
 
-* `"local"`
-  * `"base_url"`: The base URL for accessing archived files. 
-    * If archiving to a folder named `audio` on a webserver who's root folder is `/var/www/public_html` this would be `https://example.com/audio/`
+Use this if there is a local web server on the machine.
+
+- **local**: 
+  - **base_url**: 
+    - *Type*: `str`
+    - *Description*: The base URL for accessing archived files.
+    - Example: If archiving to a folder named `audio` on a web server whose root folder is `/var/www/public_html`, this would be `https://example.com/audio/`.
