@@ -17,30 +17,52 @@ Audio compression from the WAV Trunk Recorder creates to MP3 or M4A. This can be
 }
 ```
 
-## M4A Compression
-M4A Compression is required for some functions.
+### M4A Compression
 
-* `audio_compression`
-  * `m4a_enabled`
-    * `0` to disabled M4A Compression
-    * `1` to enable M4A Compression
-  * `m4a_sample_rate`
-    * Output sample rate default is `16000`
-  * `m4a_bitrate`
-    * Output file bitrate, default is `96` (96k)
-  * `m4a_normalization`
-    * Normalize output file, default is `false`
+- **m4a_enabled**: 
+  - *Type*: `int`
+  - *Description*: Indicates whether M4A compression is enabled. 
+    - `0`: Disable M4A compression.
+    - `1`: Enable M4A compression.
 
-## MP3 Compression
-MP3 Compression is required for some functions.
+- **m4a_sample_rate**: 
+  - *Type*: `int`
+  - *Default*: `16000`
+  - *Description*: The sample rate for the M4A output file in Hz.
 
-* `audio_compression`
-  * `mp3_enabled`
-    * `0` to disabled MP3 Compression
-    * `1` to enable MP3 Compression
-  * `mp3_sample_rate`
-    * Output sample rate default is `16000`
-  * `mp3_bitrate`
-    * Output file bitrate, default is `96` (96k)
-  * `mp3_normalization`
-    * Normalize output file, default is `false`
+- **m4a_bitrate**: 
+  - *Type*: `int`
+  - *Default*: `96`
+  - *Description*: The bitrate for the M4A output file in kbps.
+
+- **m4a_normalization**: 
+  - *Type*: `bool`
+  - *Default*: `false`
+  - *Description*: Indicates whether to normalize the M4A output file. 
+    - `false`: Do not normalize.
+    - `true`: Normalize.
+
+### MP3 Compression
+
+- **mp3_enabled**: 
+  - *Type*: `int`
+  - *Description*: Indicates whether MP3 compression is enabled. 
+    - `0`: Disable MP3 compression.
+    - `1`: Enable MP3 compression.
+
+- **mp3_sample_rate**: 
+  - *Type*: `int`
+  - *Default*: `16000`
+  - *Description*: The sample rate for the MP3 output file in Hz.
+
+- **mp3_bitrate**: 
+  - *Type*: `int`
+  - *Default*: `96`
+  - *Description*: The bitrate for the MP3 output file in kbps.
+
+- **mp3_normalization**: 
+  - *Type*: `bool`
+  - *Default*: `false`
+  - *Description*: Indicates whether to normalize the MP3 output file. 
+    - `false`: Do not normalize.
+    - `true`: Normalize.
